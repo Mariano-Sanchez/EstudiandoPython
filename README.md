@@ -1,2 +1,2 @@
-# PruebasPython
+# AprendiendoPython
 Aprendiendo Python

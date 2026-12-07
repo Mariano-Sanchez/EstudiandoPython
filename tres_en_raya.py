@@ -45,6 +45,7 @@ soluciones = (
     (0, 0, 1, 0, 1, 0, 1, 0, 0),
 )
 
+# Definición del contenido de las celdas
 casillas = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 jugadas = 0  # inicializa el contador de las jugadas
 
